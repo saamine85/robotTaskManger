@@ -1,0 +1,15 @@
+1771577244258	geckodriver	INFO	Listening on 127.0.0.1:49810
+1771577247422	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "49811" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\RANDOM\\AppData\\Local\\Temp\\rust_mozprofilesCVml7"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1771577247953	Marionette	INFO	Marionette enabled
+1771577248145	Marionette	INFO	Listening on port 49818
+WebDriver BiDi listening on ws://127.0.0.1:49811
+Read port: 49818
+1771577248330	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: moz-src:///browser/components/search/SearchOneOffs.sys.mjs, line 392: TypeError: aEngine.getIconURL is not a function
+console.error: "buildList failed: " [Exception... "Failure"  nsresult: "0x80004005 (NS_ERROR_FAILURE)"  location: "<unknown>"  data: no]
+1771587611587	Marionette	INFO	Stopped listening on port 49818
+Dynamically enable window occlusion 1
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.

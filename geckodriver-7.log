@@ -1,0 +1,13 @@
+1771498565048	geckodriver	INFO	Listening on 127.0.0.1:58264
+1771498568208	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58265" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\RANDOM\\AppData\\Local\\Temp\\rust_mozprofilej2fRDM"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1771498568723	Marionette	INFO	Marionette enabled
+1771498568895	Marionette	INFO	Listening on port 58276
+WebDriver BiDi listening on ws://127.0.0.1:58265
+Read port: 58276
+1771498569040	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: moz-src:///browser/components/search/SearchOneOffs.sys.mjs, line 392: TypeError: aEngine.getIconURL is not a function
+console.error: "buildList failed: " [Exception... "Failure"  nsresult: "0x80004005 (NS_ERROR_FAILURE)"  location: "<unknown>"  data: no]
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://213.32.21.110."

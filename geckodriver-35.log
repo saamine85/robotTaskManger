@@ -1,0 +1,20 @@
+1771576847343	geckodriver	INFO	Listening on 127.0.0.1:49702
+1771576850573	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "49703" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\RANDOM\\AppData\\Local\\Temp\\rust_mozprofilenFmcok"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1771576851484	Marionette	INFO	Marionette enabled
+1771576851651	Marionette	INFO	Listening on port 49712
+WebDriver BiDi listening on ws://127.0.0.1:49703
+Read port: 49712
+1771576851824	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://213.32.21.110."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://213.32.21.110."
+JavaScript error: moz-src:///browser/components/search/SearchOneOffs.sys.mjs, line 392: TypeError: aEngine.getIconURL is not a function
+JavaScript error: resource:///modules/sessionstore/SessionStore.sys.mjs, line 2866: NotFoundError: No such JSProcessActor 'DevToolsProcess'
+JavaScript error: resource:///modules/sessionstore/SessionStore.sys.mjs, line 2866: NotFoundError: No such JSProcessActor 'DevToolsProcess'
+JavaScript error: resource:///modules/sessionstore/SessionStore.sys.mjs, line 2866: NotFoundError: No such JSProcessActor 'DevToolsProcess'
+1771587614871	Marionette	INFO	Stopped listening on port 49712
+Dynamically enable window occlusion 1
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.
+console.error: "Error in worker resource://devtools/client/shared/source-map-loader/worker.js" ": "

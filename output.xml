@@ -1,0 +1,1164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-02-28T15:01:14.140797" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="F:\Projecttest\tests">
+<suite id="s1-s1" name="Login appInvalid" source="F:\Projecttest\tests\Login_appInvalid.robot">
+<test id="s1-s1-t1" name="Test Login Invalide" line="6">
+<kw name="Ouvrir Application" owner="keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:17.268266" level="INFO">Opening browser 'firefox' to base url 'http://213.32.21.110/'.</msg>
+<msg time="2026-02-28T15:01:23.735169" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2026-02-28T15:01:23.735390" level="FAIL">WebDriverException: Message: Process unexpectedly closed with status 0
+</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-02-28T15:01:17.267793" elapsed="6.717039">WebDriverException: Message: Process unexpectedly closed with status 0
+</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-02-28T15:01:23.985338" elapsed="0.000096"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="NOT RUN" start="2026-02-28T15:01:23.985708" elapsed="0.000085"/>
+</kw>
+<kw name="Register Keyword To Run On Failure" owner="SeleniumLibrary">
+<arg>Capture Page Screenshot</arg>
+<doc>Sets the keyword to execute, when a SeleniumLibrary keyword fails.</doc>
+<status status="NOT RUN" start="2026-02-28T15:01:23.986083" elapsed="0.000073"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Navigateur ouvert sur ${url}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-28T15:01:23.986391" elapsed="0.000079"/>
+</kw>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<status status="FAIL" start="2026-02-28T15:01:17.254482" elapsed="6.732288">WebDriverException: Message: Process unexpectedly closed with status 0
+</status>
+</kw>
+<kw name="Remplir Email" owner="keywords">
+<arg>${INVALID_EMAIL}</arg>
+<status status="NOT RUN" start="2026-02-28T15:01:23.987634" elapsed="0.000099"/>
+</kw>
+<kw name="Remplir Password" owner="keywords">
+<arg>${INVALID_PASSWORD}</arg>
+<status status="NOT RUN" start="2026-02-28T15:01:23.988326" elapsed="0.000129"/>
+</kw>
+<kw name="Cliquer Login" owner="keywords">
+<status status="NOT RUN" start="2026-02-28T15:01:23.989297" elapsed="0.000102"/>
+</kw>
+<kw name="Vérifier Popup Invalid Credentials" owner="keywords">
+<status status="NOT RUN" start="2026-02-28T15:01:23.990181" elapsed="0.000124"/>
+</kw>
+<kw name="Fermer Application" owner="keywords">
+<status status="NOT RUN" start="2026-02-28T15:01:23.990932" elapsed="0.000159"/>
+</kw>
+<doc>Vérifie que le login invalide affiche un popup et ferme correctement</doc>
+<status status="FAIL" start="2026-02-28T15:01:17.253244" elapsed="6.738614">WebDriverException: Message: Process unexpectedly closed with status 0
+</status>
+</test>
+<status status="FAIL" start="2026-02-28T15:01:14.325377" elapsed="9.669418"/>
+</suite>
+<suite id="s1-s2" name="Login appvalide" source="F:\Projecttest\tests\Login_appvalide.robot">
+<test id="s1-s2-t1" name="Test Login Valide Avec Toggle Password" line="6">
+<kw name="Ouvrir Application" owner="keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:24.024812" level="INFO">Opening browser 'firefox' to base url 'http://213.32.21.110/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-28T15:01:24.024039" elapsed="8.480526"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-28T15:01:32.504831" elapsed="0.284720"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-02-28T15:01:32.789897" elapsed="0.006310"/>
+</kw>
+<kw name="Register Keyword To Run On Failure" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:32.796708" level="INFO">Capture Page Screenshot will be run on failure.</msg>
+<arg>Capture Page Screenshot</arg>
+<doc>Sets the keyword to execute, when a SeleniumLibrary keyword fails.</doc>
+<status status="PASS" start="2026-02-28T15:01:32.796475" elapsed="0.000318"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:32.797719" level="INFO">Navigateur ouvert sur http://213.32.21.110/</msg>
+<arg>Navigateur ouvert sur ${url}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:32.796963" elapsed="0.000927"/>
+</kw>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<status status="PASS" start="2026-02-28T15:01:24.022664" elapsed="8.775452"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:32.799325" level="INFO">Remplissage du champ email</msg>
+<arg>Remplissage du champ email</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:32.798642" elapsed="0.000853"/>
+</kw>
+<kw name="Remplir Email" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${EMAIL_INPUT}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:01:32.801226" elapsed="0.106286"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>${EMAIL_INPUT}</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:32.907735" elapsed="0.084674"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:32.993233" level="INFO">Typing text 'john.doe@campus-eni.fr' into text field 'xpath=//input[@type="email"]'.</msg>
+<arg>${EMAIL_INPUT}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:32.992763" elapsed="0.153582"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:33.147172" level="INFO">Email "john.doe@campus-eni.fr" saisi</msg>
+<arg>Email "${email}" saisi</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.146580" elapsed="0.000780"/>
+</kw>
+<arg>${VALID_EMAIL}</arg>
+<status status="PASS" start="2026-02-28T15:01:32.800395" elapsed="0.347117"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:33.148276" level="INFO">Remplissage du champ password</msg>
+<arg>Remplissage du champ password</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.147845" elapsed="0.000508"/>
+</kw>
+<kw name="Remplir Password" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${PASSWORD_INPUT}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.149352" elapsed="0.040923"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>${PASSWORD_INPUT}</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.190683" elapsed="0.054400"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:33.246099" level="INFO">Typing text 'secret' into text field 'xpath=//input[@formcontrolname="password"]'.</msg>
+<arg>${PASSWORD_INPUT}</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.245469" elapsed="0.042676"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:33.289135" level="INFO">Mot de passe saisi</msg>
+<arg>Mot de passe saisi</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.288524" elapsed="0.000790"/>
+</kw>
+<arg>${VALID_PASSWORD}</arg>
+<status status="PASS" start="2026-02-28T15:01:33.148911" elapsed="0.140597"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:33.290570" level="INFO">Vérification que le mot de passe est masqué</msg>
+<arg>Vérification que le mot de passe est masqué</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.289962" elapsed="0.000745"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:33.308868" level="INFO">${type_before} = password</msg>
+<var>${type_before}</var>
+<arg>${PASSWORD_INPUT}</arg>
+<arg>type</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.291293" elapsed="0.017664"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${type_before}</arg>
+<arg>password</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.310659" elapsed="0.001183"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:33.312833" level="INFO">Champ password initialement masqué (type="password")</msg>
+<arg>Champ password initialement masqué (type="password")</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.312270" elapsed="0.000683"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:33.313977" level="INFO">Cliquer sur le bouton "œil" pour rendre le mot de passe visible</msg>
+<arg>Cliquer sur le bouton "œil" pour rendre le mot de passe visible</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.313504" elapsed="0.000596"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:33.315218" level="INFO">Clicking element 'xpath=//button[contains(@aria-label,"password")]'.</msg>
+<arg>xpath=//button[contains(@aria-label,"password")]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.314829" elapsed="0.276862"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:33.592602" level="INFO">Vérification que le mot de passe est devenu visible</msg>
+<arg>Vérification que le mot de passe est devenu visible</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.592118" elapsed="0.000583"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:33.617420" level="INFO">${type_after} = text</msg>
+<var>${type_after}</var>
+<arg>${PASSWORD_INPUT}</arg>
+<arg>type</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.593157" elapsed="0.024389"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${type_after}</arg>
+<arg>text</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.620135" elapsed="0.001322"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:33.623270" level="INFO">Mot de passe visible après clic sur l'œil</msg>
+<arg>Mot de passe visible après clic sur l'œil</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.622495" elapsed="0.000917"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:33.624450" level="INFO">Cliquer sur le bouton login</msg>
+<arg>Cliquer sur le bouton login</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.623918" elapsed="0.000677"/>
+</kw>
+<kw name="Cliquer Login" owner="keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:33.626213" level="INFO">Clicking element 'xpath=//button[@type='submit']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.625728" elapsed="0.108077"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:33.734330" level="INFO">Bouton Login cliqué</msg>
+<arg>Bouton Login cliqué</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.734006" elapsed="0.000389"/>
+</kw>
+<status status="PASS" start="2026-02-28T15:01:33.625140" elapsed="0.109353"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:33.735402" level="INFO">Vérification de la redirection vers la page tasks</msg>
+<arg>Vérification de la redirection vers la page tasks</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.735001" elapsed="0.000476"/>
+</kw>
+<kw name="Vérifier Redirection" owner="keywords">
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>${url_part}</arg>
+<arg>15s</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-02-28T15:01:33.736277" elapsed="0.617205"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:34.355160" level="INFO">Redirection vers "tasks" réussie</msg>
+<arg>Redirection vers "${url_part}" réussie</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:34.354062" elapsed="0.001313"/>
+</kw>
+<arg>tasks</arg>
+<status status="PASS" start="2026-02-28T15:01:33.735855" elapsed="0.619817"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:34.357646" level="INFO">Fermeture du navigateur</msg>
+<arg>Fermeture du navigateur</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:34.356550" elapsed="0.001339"/>
+</kw>
+<kw name="Fermer Application" owner="keywords">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-28T15:01:34.359873" elapsed="3.347347"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:37.708782" level="INFO">Navigateur fermé</msg>
+<arg>Navigateur fermé</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:37.707772" elapsed="0.001245"/>
+</kw>
+<status status="PASS" start="2026-02-28T15:01:34.358960" elapsed="3.350357"/>
+</kw>
+<doc>Vérifie le login valide, le toggle password et la redirection vers tasks</doc>
+<status status="PASS" start="2026-02-28T15:01:24.020164" elapsed="13.690101"/>
+</test>
+<status status="PASS" start="2026-02-28T15:01:24.005253" elapsed="13.707978"/>
+</suite>
+<suite id="s1-s3" name="Register app Valid" source="F:\Projecttest\tests\Register_app_Valid.robot">
+<test id="s1-s3-t1" name="Test Register Nouveau Utilisateur" line="6">
+<kw name="Ouvrir Application" owner="keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:37.724513" level="INFO">Opening browser 'firefox' to base url 'http://213.32.21.110/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-28T15:01:37.724289" elapsed="7.596301"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.320891" elapsed="0.317644"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.638866" elapsed="0.080915"/>
+</kw>
+<kw name="Register Keyword To Run On Failure" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:45.720233" level="INFO">Capture Page Screenshot will be run on failure.</msg>
+<arg>Capture Page Screenshot</arg>
+<doc>Sets the keyword to execute, when a SeleniumLibrary keyword fails.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.720025" elapsed="0.000283"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:45.721111" level="INFO">Navigateur ouvert sur http://213.32.21.110/</msg>
+<arg>Navigateur ouvert sur ${url}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.720634" elapsed="0.000553"/>
+</kw>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<status status="PASS" start="2026-02-28T15:01:37.723691" elapsed="7.997607"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:45.722089" level="INFO">Aller vers page Register</msg>
+<arg>Aller vers page Register</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.721640" elapsed="0.000521"/>
+</kw>
+<kw name="Cliquer Register" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${REGISTER_LINK}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.722919" elapsed="0.072165"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:45.795881" level="INFO">Clicking element 'xpath=//a[.//span[normalize-space()='Register']]'.</msg>
+<arg>${REGISTER_LINK}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.795461" elapsed="0.119279"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:45.915635" level="INFO">Lien Register cliqué</msg>
+<arg>Lien Register cliqué</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.915083" elapsed="0.000684"/>
+</kw>
+<status status="PASS" start="2026-02-28T15:01:45.722571" elapsed="0.193382"/>
+</kw>
+<kw name="Vérifier Redirection" owner="keywords">
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>${url_part}</arg>
+<arg>15s</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.917002" elapsed="0.063919"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:45.981687" level="INFO">Redirection vers "register" réussie</msg>
+<arg>Redirection vers "${url_part}" réussie</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.981195" elapsed="0.000584"/>
+</kw>
+<arg>register</arg>
+<status status="PASS" start="2026-02-28T15:01:45.916464" elapsed="0.065424"/>
+</kw>
+<kw name="Créer Email Aléatoire" owner="keywords">
+<kw name="Generate Random String" owner="String">
+<msg time="2026-02-28T15:01:45.983523" level="INFO">${rand} = yOpxz</msg>
+<var>${rand}</var>
+<arg>5</arg>
+<arg>[LETTERS]</arg>
+<doc>Generates a string with a desired ``length`` from the given ``chars``.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.982869" elapsed="0.000756"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-28T15:01:45.984551" level="INFO">${email} = user_yOpxz@test.fr</msg>
+<var>${email}</var>
+<arg>user_${rand}@test.fr</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.983905" elapsed="0.000719"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:45.985397" level="INFO">Email aléatoire créé: user_yOpxz@test.fr</msg>
+<arg>Email aléatoire créé: ${email}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.984869" elapsed="0.000629"/>
+</kw>
+<return>
+<value>${email}</value>
+<status status="PASS" start="2026-02-28T15:01:45.985631" elapsed="0.000112"/>
+</return>
+<msg time="2026-02-28T15:01:45.986038" level="INFO">${new_email} = user_yOpxz@test.fr</msg>
+<var>${new_email}</var>
+<status status="PASS" start="2026-02-28T15:01:45.982377" elapsed="0.003707"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:45.987055" level="INFO">Remplir formulaire</msg>
+<arg>Remplir formulaire</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.986509" elapsed="0.000691"/>
+</kw>
+<kw name="Remplir Email" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${EMAIL_INPUT}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:01:45.988385" elapsed="0.020287"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>${EMAIL_INPUT}</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.009192" elapsed="0.024797"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:46.034895" level="INFO">Typing text 'user_yOpxz@test.fr' into text field 'xpath=//input[@type="email"]'.</msg>
+<arg>${EMAIL_INPUT}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.034260" elapsed="0.073470"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:46.108362" level="INFO">Email "user_yOpxz@test.fr" saisi</msg>
+<arg>Email "${email}" saisi</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.107946" elapsed="0.000489"/>
+</kw>
+<arg>${new_email}</arg>
+<status status="PASS" start="2026-02-28T15:01:45.987784" elapsed="0.120758"/>
+</kw>
+<kw name="Remplir Password" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${PASSWORD_INPUT}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.110523" elapsed="0.013526"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>${PASSWORD_INPUT}</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.124457" elapsed="0.023290"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:46.148325" level="INFO">Typing text 'secret123' into text field 'xpath=//input[@formcontrolname="password"]'.</msg>
+<arg>${PASSWORD_INPUT}</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.147980" elapsed="0.032114"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:46.180885" level="INFO">Mot de passe saisi</msg>
+<arg>Mot de passe saisi</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.180388" elapsed="0.000614"/>
+</kw>
+<arg>secret123</arg>
+<status status="PASS" start="2026-02-28T15:01:46.109108" elapsed="0.072083"/>
+</kw>
+<kw name="Remplir Confirm Password" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CONFIRM_PASSWORD_INPUT}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.182759" elapsed="0.018029"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:46.201591" level="INFO">Typing text 'secret123' into text field 'xpath=//input[@formcontrolname="confirmPassword"]'.</msg>
+<arg>${CONFIRM_PASSWORD_INPUT}</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.201142" elapsed="0.117980"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:46.319618" level="INFO">Confirm Password saisi</msg>
+<arg>Confirm Password saisi</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.319311" elapsed="0.000367"/>
+</kw>
+<arg>secret123</arg>
+<status status="PASS" start="2026-02-28T15:01:46.181876" elapsed="0.137889"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:46.320640" level="INFO">Soumettre formulaire</msg>
+<arg>Soumettre formulaire</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.320269" elapsed="0.000498"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${REGISTER_BUTTON}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.321137" elapsed="0.025397"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:46.347374" level="INFO">Clicking element 'xpath=//button[.//span[normalize-space()='Register']]'.</msg>
+<arg>${REGISTER_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.347028" elapsed="0.120371"/>
+</kw>
+<kw name="Vérifier Redirection" owner="keywords">
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>${url_part}</arg>
+<arg>15s</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.468474" elapsed="0.003975"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:46.473311" level="INFO">Redirection vers "http://213.32.21.110/" réussie</msg>
+<arg>Redirection vers "${url_part}" réussie</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.472734" elapsed="0.000686"/>
+</kw>
+<arg>${URL}</arg>
+<status status="PASS" start="2026-02-28T15:01:46.467920" elapsed="0.005641"/>
+</kw>
+<kw name="Fermer Application" owner="keywords">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-28T15:01:46.474456" elapsed="3.277229"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:49.752286" level="INFO">Navigateur fermé</msg>
+<arg>Navigateur fermé</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:49.751863" elapsed="0.000494"/>
+</kw>
+<status status="PASS" start="2026-02-28T15:01:46.474009" elapsed="3.278430"/>
+</kw>
+<status status="PASS" start="2026-02-28T15:01:37.722814" elapsed="12.030068"/>
+</test>
+<status status="PASS" start="2026-02-28T15:01:37.716468" elapsed="12.037536"/>
+</suite>
+<suite id="s1-s4" name="Task App" source="F:\Projecttest\tests\task_app.robot">
+<kw name="Ouvrir Application" owner="keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:49.770143" level="INFO">Opening browser 'firefox' to base url 'http://213.32.21.110/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-28T15:01:49.769848" elapsed="7.656960"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-28T15:01:57.427073" elapsed="0.335889"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-02-28T15:01:57.763205" elapsed="0.041332"/>
+</kw>
+<kw name="Register Keyword To Run On Failure" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:57.804934" level="INFO">Capture Page Screenshot will be run on failure.</msg>
+<arg>Capture Page Screenshot</arg>
+<doc>Sets the keyword to execute, when a SeleniumLibrary keyword fails.</doc>
+<status status="PASS" start="2026-02-28T15:01:57.804739" elapsed="0.000263"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:57.805544" level="INFO">Navigateur ouvert sur http://213.32.21.110/</msg>
+<arg>Navigateur ouvert sur ${url}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:57.805155" elapsed="0.000462"/>
+</kw>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<status status="PASS" start="2026-02-28T15:01:49.769196" elapsed="8.036536"/>
+</kw>
+<test id="s1-s4-t1" name="Full Task Lifecycle Test" line="11">
+<kw name="Remplir Email" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${EMAIL_INPUT}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:01:57.807349" elapsed="0.057401"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>${EMAIL_INPUT}</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:57.864961" elapsed="0.043590"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:57.909051" level="INFO">Typing text 'john.doe@campus-eni.fr' into text field 'xpath=//input[@type="email"]'.</msg>
+<arg>${EMAIL_INPUT}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:57.908752" elapsed="0.111977"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:58.021639" level="INFO">Email "john.doe@campus-eni.fr" saisi</msg>
+<arg>Email "${email}" saisi</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:58.021086" elapsed="0.000649"/>
+</kw>
+<arg>${VALID_EMAIL}</arg>
+<status status="PASS" start="2026-02-28T15:01:57.806780" elapsed="0.215096"/>
+</kw>
+<kw name="Remplir Password" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${PASSWORD_INPUT}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:01:58.023122" elapsed="0.036222"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>${PASSWORD_INPUT}</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:58.059561" elapsed="0.020875"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:58.081389" level="INFO">Typing text 'secret' into text field 'xpath=//input[@formcontrolname="password"]'.</msg>
+<arg>${PASSWORD_INPUT}</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:58.080827" elapsed="0.047732"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:58.129335" level="INFO">Mot de passe saisi</msg>
+<arg>Mot de passe saisi</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:58.128842" elapsed="0.000606"/>
+</kw>
+<arg>${VALID_PASSWORD}</arg>
+<status status="PASS" start="2026-02-28T15:01:58.022476" elapsed="0.107125"/>
+</kw>
+<kw name="Cliquer Login" owner="keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:58.130750" level="INFO">Clicking element 'xpath=//button[@type='submit']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:58.130468" elapsed="0.103310"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:58.234624" level="INFO">Bouton Login cliqué</msg>
+<arg>Bouton Login cliqué</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:58.234088" elapsed="0.000652"/>
+</kw>
+<status status="PASS" start="2026-02-28T15:01:58.130091" elapsed="0.104808"/>
+</kw>
+<kw name="Vérifier Redirection" owner="keywords">
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>${url_part}</arg>
+<arg>15s</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-02-28T15:01:58.236838" elapsed="0.632349"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:01:58.871297" level="INFO">Redirection vers "tasks" réussie</msg>
+<arg>Redirection vers "${url_part}" réussie</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:01:58.869910" elapsed="0.001834"/>
+</kw>
+<arg>tasks</arg>
+<status status="PASS" start="2026-02-28T15:01:58.236236" elapsed="0.635860"/>
+</kw>
+<kw name="Add New Task" owner="keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:58.875700" level="INFO">Clicking element 'xpath=//mat-icon[normalize-space()='add']'.</msg>
+<arg>${ADD_ICON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:58.874923" elapsed="0.091137"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${TITLE_INPUT}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:01:58.966389" elapsed="0.098419"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:59.065810" level="INFO">Typing text 'Test Task' into text field 'xpath=//input[@formcontrolname='title']'.</msg>
+<arg>${TITLE_INPUT}</arg>
+<arg>${title}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:59.065152" elapsed="0.031643"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:59.097366" level="INFO">Typing text 'This is a test task' into text field 'xpath=//textarea[@formcontrolname='description']'.</msg>
+<arg>${DESC_INPUT}</arg>
+<arg>${description}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:59.097026" elapsed="0.317469"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:01:59.415544" level="INFO">Clicking button 'xpath=//button[.//span[text()='Add Task']]'.</msg>
+<arg>${ADD_TASK_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:01:59.414844" elapsed="0.081649"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${title}</arg>
+<arg>15s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-28T15:01:59.496677" elapsed="2.492948"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:01.990177" level="INFO">Tâche "Test Task" ajoutée</msg>
+<arg>Tâche "${title}" ajoutée</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:01.989820" elapsed="0.000421"/>
+</kw>
+<arg>${TASK_TITLE}</arg>
+<arg>${TASK_DESC}</arg>
+<status status="PASS" start="2026-02-28T15:01:58.873290" elapsed="3.117037"/>
+</kw>
+<kw name="Verify Task Exists" owner="keywords">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${title}</arg>
+<arg>15s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-28T15:02:01.991047" elapsed="0.005396"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:01.997640" level="INFO">Tâche "Test Task" trouvée</msg>
+<arg>Tâche "${title}" trouvée</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:01.996874" elapsed="0.000920"/>
+</kw>
+<arg>${TASK_TITLE}</arg>
+<status status="PASS" start="2026-02-28T15:02:01.990724" elapsed="0.007292"/>
+</kw>
+<kw name="Edit Task" owner="keywords">
+<kw name="Open Task Menu" owner="keywords">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-28T15:02:02.001080" level="INFO">${MENU_ICON} = xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='Test Task']/ancestor::div[contains(@class,'flex')]//button[.//mat-icon[normalize-space()='more_vert']]</msg>
+<var>${MENU_ICON}</var>
+<arg>xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='${title}']/ancestor::div[contains(@class,'flex')]//button[.//mat-icon[normalize-space()='more_vert']]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-28T15:02:02.000337" elapsed="0.000811"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${MENU_ICON}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-28T15:02:02.001377" elapsed="0.281241"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${MENU_ICON}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-28T15:02:02.282827" elapsed="0.014269"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:02.297546" level="INFO">Clicking element 'xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='Test Task']/ancestor::div[contains(@class,'flex')]//button[.//mat-icon[normalize-space()='more_vert']]'.</msg>
+<arg>${MENU_ICON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:02.297290" elapsed="0.071728"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-28T15:02:02.870684" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-28T15:02:02.369252" elapsed="0.501665"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:02.872126" level="INFO">Menu ouvert pour la tâche "Test Task"</msg>
+<arg>Menu ouvert pour la tâche "${title}"</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:02.871308" elapsed="0.000972"/>
+</kw>
+<arg>${current_title}</arg>
+<status status="PASS" start="2026-02-28T15:02:01.999649" elapsed="0.872836"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-28T15:02:02.874582" level="INFO">${EDIT_MENU_BUTTON} = xpath=//button[contains(@class,'mat-mdc-menu-item')]//span[normalize-space()='Edit']</msg>
+<var>${EDIT_MENU_BUTTON}</var>
+<arg>xpath=//button[contains(@class,'mat-mdc-menu-item')]//span[normalize-space()='Edit']</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-28T15:02:02.873444" elapsed="0.001251"/>
+</kw>
+<kw name="Click Menu Item" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${menu_item_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:02:02.876032" elapsed="0.017327"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${menu_item_xpath}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-28T15:02:02.893604" elapsed="0.263859"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${menu_item_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-28T15:02:03.157665" elapsed="0.012595"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:03.170753" level="INFO">Clicking element 'xpath=//button[contains(@class,'mat-mdc-menu-item')]//span[normalize-space()='Edit']'.</msg>
+<arg>${menu_item_xpath}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:03.170476" elapsed="0.066710"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:03.237743" level="INFO">Menu item cliqué</msg>
+<arg>Menu item cliqué</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:03.237400" elapsed="0.000413"/>
+</kw>
+<arg>${EDIT_MENU_BUTTON}</arg>
+<status status="PASS" start="2026-02-28T15:02:02.875208" elapsed="0.362703"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${TITLE_INPUT}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:02:03.238059" elapsed="0.111951"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>${TITLE_INPUT}</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:03.350314" elapsed="0.014969"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:03.366202" level="INFO">Typing text 'Updated Task' into text field 'xpath=//input[@formcontrolname='title']'.</msg>
+<arg>${TITLE_INPUT}</arg>
+<arg>${new_title}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:03.365612" elapsed="0.033616"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>${DESC_INPUT}</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:03.399557" elapsed="0.018509"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:03.418720" level="INFO">Typing text 'Updated description' into text field 'xpath=//textarea[@formcontrolname='description']'.</msg>
+<arg>${DESC_INPUT}</arg>
+<arg>${new_description}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:03.418334" elapsed="0.038568"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:03.457703" level="INFO">Clicking button 'xpath=//button[.//span[text()='Update']]'.</msg>
+<arg>${UPDATE_TASK_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:03.457241" elapsed="0.089466"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${new_title}</arg>
+<arg>15s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-28T15:02:03.546977" elapsed="2.216629"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:05.764535" level="INFO">Tâche "Test Task" éditée vers "Updated Task"</msg>
+<arg>Tâche "${current_title}" éditée vers "${new_title}"</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:05.764059" elapsed="0.000558"/>
+</kw>
+<arg>${TASK_TITLE}</arg>
+<arg>${TASK_TITLE_EDITED}</arg>
+<arg>${TASK_DESC_EDITED}</arg>
+<status status="PASS" start="2026-02-28T15:02:01.998862" elapsed="3.765855"/>
+</kw>
+<kw name="Verify Task Exists" owner="keywords">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${title}</arg>
+<arg>15s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-28T15:02:05.765620" elapsed="0.004978"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:05.771149" level="INFO">Tâche "Updated Task" trouvée</msg>
+<arg>Tâche "${title}" trouvée</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:05.770793" elapsed="0.000417"/>
+</kw>
+<arg>${TASK_TITLE_EDITED}</arg>
+<status status="PASS" start="2026-02-28T15:02:05.765264" elapsed="0.006089"/>
+</kw>
+<kw name="Toggle Task Checkbox" owner="keywords">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-28T15:02:05.772518" level="INFO">${TASK_CONTAINER} = xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='Updated Task']/ancestor::div[contains(@class,'flex')]</msg>
+<var>${TASK_CONTAINER}</var>
+<arg>xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='${title}']/ancestor::div[contains(@class,'flex')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-28T15:02:05.772144" elapsed="0.000416"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-28T15:02:05.773053" level="INFO">${CHECKBOX} = xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='Updated Task']/ancestor::div[contains(@class,'flex')]//mat-checkbox//input[@type='checkbox']</msg>
+<var>${CHECKBOX}</var>
+<arg>${TASK_CONTAINER}//mat-checkbox//input[@type='checkbox']</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-28T15:02:05.772689" elapsed="0.000401"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${CHECKBOX}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-28T15:02:05.773218" elapsed="0.277945"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${CHECKBOX}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.051347" elapsed="0.012471"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:06.064304" level="INFO">Clicking element 'xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='Updated Task']/ancestor::div[contains(@class,'flex')]//mat-checkbox//input[@type='checkbox']'.</msg>
+<arg>${CHECKBOX}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.064019" elapsed="0.073393"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:06.138173" level="INFO">Checkbox de la tâche "Updated Task" togglée</msg>
+<arg>Checkbox de la tâche "${title}" togglée</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.137647" elapsed="0.000607"/>
+</kw>
+<arg>${TASK_TITLE_EDITED}</arg>
+<status status="PASS" start="2026-02-28T15:02:05.771801" elapsed="0.366579"/>
+</kw>
+<kw name="Toggle Task Checkbox" owner="keywords">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-28T15:02:06.140985" level="INFO">${TASK_CONTAINER} = xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='Updated Task']/ancestor::div[contains(@class,'flex')]</msg>
+<var>${TASK_CONTAINER}</var>
+<arg>xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='${title}']/ancestor::div[contains(@class,'flex')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.140325" elapsed="0.000705"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-28T15:02:06.142089" level="INFO">${CHECKBOX} = xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='Updated Task']/ancestor::div[contains(@class,'flex')]//mat-checkbox//input[@type='checkbox']</msg>
+<var>${CHECKBOX}</var>
+<arg>${TASK_CONTAINER}//mat-checkbox//input[@type='checkbox']</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.141350" elapsed="0.000803"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${CHECKBOX}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.142389" elapsed="0.279230"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${CHECKBOX}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.422193" elapsed="0.028190"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:06.451377" level="INFO">Clicking element 'xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='Updated Task']/ancestor::div[contains(@class,'flex')]//mat-checkbox//input[@type='checkbox']'.</msg>
+<arg>${CHECKBOX}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.450822" elapsed="0.073698"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:06.525561" level="INFO">Checkbox de la tâche "Updated Task" togglée</msg>
+<arg>Checkbox de la tâche "${title}" togglée</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.524869" elapsed="0.000899"/>
+</kw>
+<arg>${TASK_TITLE_EDITED}</arg>
+<status status="PASS" start="2026-02-28T15:02:06.139432" elapsed="0.386571"/>
+</kw>
+<kw name="Delete Task" owner="keywords">
+<kw name="Open Task Menu" owner="keywords">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-28T15:02:06.527975" level="INFO">${MENU_ICON} = xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='Updated Task']/ancestor::div[contains(@class,'flex')]//button[.//mat-icon[normalize-space()='more_vert']]</msg>
+<var>${MENU_ICON}</var>
+<arg>xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='${title}']/ancestor::div[contains(@class,'flex')]//button[.//mat-icon[normalize-space()='more_vert']]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.527521" elapsed="0.000509"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${MENU_ICON}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.528191" elapsed="0.267486"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${MENU_ICON}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.795884" elapsed="0.034913"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:06.831325" level="INFO">Clicking element 'xpath=//span[contains(@class,'mat-mdc-list-item-title') and normalize-space()='Updated Task']/ancestor::div[contains(@class,'flex')]//button[.//mat-icon[normalize-space()='more_vert']]'.</msg>
+<arg>${MENU_ICON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.830988" elapsed="0.073052"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-28T15:02:07.404856" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-28T15:02:06.904228" elapsed="0.500981"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:07.407135" level="INFO">Menu ouvert pour la tâche "Updated Task"</msg>
+<arg>Menu ouvert pour la tâche "${title}"</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:07.405827" elapsed="0.001569"/>
+</kw>
+<arg>${title}</arg>
+<status status="PASS" start="2026-02-28T15:02:06.527153" elapsed="0.880621"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-28T15:02:07.408260" level="INFO">${DELETE_MENU_BUTTON} = xpath=//button[contains(@class,'mat-mdc-menu-item')]//span[normalize-space()='Delete']</msg>
+<var>${DELETE_MENU_BUTTON}</var>
+<arg>xpath=//button[contains(@class,'mat-mdc-menu-item')]//span[normalize-space()='Delete']</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-28T15:02:07.407991" elapsed="0.000301"/>
+</kw>
+<kw name="Click Menu Item" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${menu_item_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:02:07.408728" elapsed="0.011611"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${menu_item_xpath}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-28T15:02:07.420517" elapsed="0.265334"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${menu_item_xpath}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-28T15:02:07.686488" elapsed="0.028923"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:07.716046" level="INFO">Clicking element 'xpath=//button[contains(@class,'mat-mdc-menu-item')]//span[normalize-space()='Delete']'.</msg>
+<arg>${menu_item_xpath}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:07.715691" elapsed="0.086779"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:07.803066" level="INFO">Menu item cliqué</msg>
+<arg>Menu item cliqué</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:07.802668" elapsed="0.000472"/>
+</kw>
+<arg>${DELETE_MENU_BUTTON}</arg>
+<status status="PASS" start="2026-02-28T15:02:07.408459" elapsed="0.394782"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CONFIRM_DIALOG}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:02:07.803480" elapsed="0.014104"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${CONFIRM_OK_BUTTON}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-28T15:02:07.817795" elapsed="0.264729"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${CONFIRM_OK_BUTTON}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-28T15:02:08.082759" elapsed="0.014078"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:08.097396" level="INFO">Clicking element 'xpath=//div[contains(@class,'mat-mdc-dialog-surface')]//button[normalize-space()='Ok']'.</msg>
+<arg>${CONFIRM_OK_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:08.097093" elapsed="0.066894"/>
+</kw>
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Element Should Not Be Visible" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:08.272572" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-24.png"&gt;&lt;img src="selenium-screenshot-24.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-28T15:02:08.272843" level="FAIL">The element 'xpath=//span[normalize-space()='Updated Task']/ancestor::div[contains(@class,'flex')]' should not be visible, but it is.</msg>
+<arg>xpath=//span[normalize-space()='${title}']/ancestor::div[contains(@class,'flex')]</arg>
+<doc>Verifies that the element identified by ``locator`` is NOT visible.</doc>
+<status status="FAIL" start="2026-02-28T15:02:08.164930" elapsed="0.139049">The element 'xpath=//span[normalize-space()='Updated Task']/ancestor::div[contains(@class,'flex')]' should not be visible, but it is.</status>
+</kw>
+<kw name="Element Should Not Be Visible" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:14.317619" level="INFO">Element 'xpath=//span[normalize-space()='Updated Task']/ancestor::div[contains(@class,'flex')]' did not exist.</msg>
+<arg>xpath=//span[normalize-space()='${title}']/ancestor::div[contains(@class,'flex')]</arg>
+<doc>Verifies that the element identified by ``locator`` is NOT visible.</doc>
+<status status="PASS" start="2026-02-28T15:02:09.305235" elapsed="5.012860"/>
+</kw>
+<arg>15s</arg>
+<arg>1s</arg>
+<arg>Element Should Not Be Visible</arg>
+<arg>xpath=//span[normalize-space()='${title}']/ancestor::div[contains(@class,'flex')]</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2026-02-28T15:02:08.164251" elapsed="6.154204"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:14.320202" level="INFO">Tâche "Updated Task" supprimée</msg>
+<arg>Tâche "${title}" supprimée</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:14.319055" elapsed="0.001363"/>
+</kw>
+<arg>${TASK_TITLE_EDITED}</arg>
+<status status="PASS" start="2026-02-28T15:02:06.526616" elapsed="7.794108"/>
+</kw>
+<kw name="Logout And Verify" owner="keywords">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${LOGOUT_ICON}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-28T15:02:14.322874" elapsed="0.277660"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${LOGOUT_ICON}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-28T15:02:14.600902" elapsed="0.012316"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-28T15:02:14.613667" level="INFO">Clicking element 'xpath=//mat-icon[normalize-space()='logout']'.</msg>
+<arg>${LOGOUT_ICON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-28T15:02:14.613418" elapsed="0.217990"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LOGIN_BUTTON}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-28T15:02:14.831741" elapsed="0.031885"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:14.864139" level="INFO">Déconnexion réussie</msg>
+<arg>Déconnexion réussie</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:14.863822" elapsed="0.000380"/>
+</kw>
+<status status="PASS" start="2026-02-28T15:02:14.321948" elapsed="0.542342"/>
+</kw>
+<doc>Test add, edit, delete, checkbox and logout</doc>
+<status status="PASS" start="2026-02-28T15:01:57.805875" elapsed="17.058665"/>
+</test>
+<kw name="Fermer Application" owner="keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-28T15:02:14.865937" elapsed="3.504761"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-28T15:02:18.372417" level="INFO">Navigateur fermé</msg>
+<arg>Navigateur fermé</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-28T15:02:18.371317" elapsed="0.001370"/>
+</kw>
+<status status="PASS" start="2026-02-28T15:02:14.865722" elapsed="3.507299"/>
+</kw>
+<status status="PASS" start="2026-02-28T15:01:49.755209" elapsed="28.617992"/>
+</suite>
+<status status="FAIL" start="2026-02-28T15:01:14.142732" elapsed="64.233620"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="3" fail="1" skip="0">Tests</stat>
+<stat name="Login appInvalid" id="s1-s1" pass="0" fail="1" skip="0">Tests.Login appInvalid</stat>
+<stat name="Login appvalide" id="s1-s2" pass="1" fail="0" skip="0">Tests.Login appvalide</stat>
+<stat name="Register app Valid" id="s1-s3" pass="1" fail="0" skip="0">Tests.Register app Valid</stat>
+<stat name="Task App" id="s1-s4" pass="1" fail="0" skip="0">Tests.Task App</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,15 @@
+1771500140472	geckodriver	INFO	Listening on 127.0.0.1:59167
+1771500143616	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "59168" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\RANDOM\\AppData\\Local\\Temp\\rust_mozprofileJzhqFA"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1771500144183	Marionette	INFO	Marionette enabled
+1771500144363	Marionette	INFO	Listening on port 59176
+WebDriver BiDi listening on ws://127.0.0.1:59168
+Read port: 59176
+1771500144565	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://213.32.21.110."
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://213.32.21.110."
+1771500149584	Marionette	INFO	Stopped listening on port 59176
+Dynamically enable window occlusion 1
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.

@@ -1,0 +1,16 @@
+1771499995050	geckodriver	INFO	Listening on 127.0.0.1:59019
+1771499998210	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "59020" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\RANDOM\\AppData\\Local\\Temp\\rust_mozprofileqBIOw3"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1771499999129	Marionette	INFO	Marionette enabled
+1771499999292	Marionette	INFO	Listening on port 59029
+WebDriver BiDi listening on ws://127.0.0.1:59020
+Read port: 59029
+1771499999455	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: moz-src:///browser/components/search/SearchOneOffs.sys.mjs, line 392: TypeError: aEngine.getIconURL is not a function
+console.error: "Failed to fetch and parse page data: [Exception... \"Only handling https\"  nsresult: \"0x804b0012 (NS_ERROR_UNKNOWN_PROTOCOL)\"  location: \"JS frame :: resource:///actors/LinkPreviewChild.sys.mjs :: fetchHTML :: line 47\"  data: no]"
+console.warn: LoginRecipes: "Falling back to a synchronous message for: http://213.32.21.110."
+Exiting due to channel error.
+Exiting due to channel error.
+Exiting due to channel error.
